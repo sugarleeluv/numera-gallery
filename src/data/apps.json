@@ -1,0 +1,137 @@
+[
+  {
+    "id": "kalkulator-hpp-full-costing",
+    "name": "Kalkulator HPP (Full Costing)",
+    "category": "Accounting / Business",
+    "platform": "Gemini Canvas",
+    "tagline": "Hitung modal presisi, tentukan harga jual anti-boncos.",
+    "shortDescription": "Menghitung HPP per unit secara akurat dengan metode Full Costing, mulai dari bahan baku hingga biaya overhead. Dilengkapi rekomendasi harga jual dan simulasi margin interaktif untuk bantu UMKM menentukan profit paling aman.",
+    "launchUrl": "https://share.gemini.google/1rq6QUICivSO",
+    "previewType": "hpp-full-costing",
+    "previewImage": "/previews/hpp-full-costing.png",
+    "previewAlt": "Tampilan antarmuka Kalkulator HPP (Full Costing) menampilkan ringkasan biaya Es Kopi Susu Gula Aren Rp 7.500 per unit",
+    "keywords": [
+      "HPP",
+      "full costing",
+      "harga pokok produksi",
+      "direct material",
+      "direct labor",
+      "overhead",
+      "margin",
+      "pricing",
+      "UMKM",
+      "akuntansi biaya"
+    ],
+    "overview": "Kalkulator HPP (Full Costing) membantu mahasiswa akuntansi maupun pelaku UMKM menghitung Harga Pokok Produksi per unit secara menyeluruh. Seluruh komponen biaya produksi, mulai dari bahan baku langsung, tenaga kerja langsung, hingga biaya overhead pabrik, dirangkum menjadi struktur biaya yang transparan lengkap dengan simulasi margin keuntungan.",
+    "useCase": "Analisis biaya produksi pada praktikum Akuntansi Biaya, perhitungan modal usaha mahasiswa/UMKM, dan penetapan harga jual berbasis target margin yang aman.",
+    "keyFeatures": [
+      "Ringkasan HPP & Struktur Biaya Full Costing (Direct Material, Direct Labor, Indirect Material, Overhead Lainnya)",
+      "Rekomendasi Harga Jual & Proyeksi Profit per batch",
+      "Kurva Simulasi Margin Interaktif (20%–70%)",
+      "Navigasi 3 Tab: Overview, Input HPP, dan Simulasi"
+    ],
+    "coreFormula": "HPP per Unit = (Direct Material + Direct Labor + Indirect Material + Overhead) ÷ Total Unit Batch",
+    "architectureNotes": [
+      "Menerapkan pendekatan Full Costing agar seluruh elemen biaya tetap dan variabel pabrik terakomodasi ke dalam harga pokok per unit.",
+      "Menghitung rekomendasi harga jual dan proyeksi laba bersih per batch secara real-time saat parameter margin digeser pada rentang 20% hingga 70%.",
+      "Berjalan langsung sebagai aplikasi interaktif di Gemini Canvas tanpa perlu instalasi maupun pembuatan akun."
+    ],
+    "usageGuide": [
+      "Klik tombol 'Launch App' untuk membuka Kalkulator HPP langsung di Gemini Canvas.",
+      "Masuk ke tab 'Input HPP' dan masukkan jumlah unit per batch beserta rincian Direct Material, Direct Labor, Indirect Material, dan Overhead Lainnya.",
+      "Buka tab 'Overview' untuk meninjau ringkasan HPP per unit, komposisi struktur biaya, dan rekomendasi harga jual.",
+      "Gunakan tab 'Simulasi' untuk menggeser target margin (20%–70%) dan melihat proyeksi profit per batch pada kurva interaktif."
+    ]
+  },
+  {
+    "id": "zero-budget",
+    "name": "Zero Budget",
+    "category": "Personal Finance",
+    "platform": "Gemini Canvas",
+    "tagline": "Kendalikan arus kas, stop uang habis tanpa jejak.",
+    "shortDescription": "Aplikasi budget planner yang menyatukan saldo multi-akun dengan fitur catat cepat sekali klik khusus pengeluaran \"bocor halus\". Dilengkapi alokasi otomatis 50/30/20 dan peringatan dini saat pengeluaran bulanan menyentuh batas 80%.",
+    "launchUrl": "https://share.gemini.google/OHwjXAWDF9dv",
+    "previewType": "zero-budget",
+    "previewImage": "/previews/zero-budget.png",
+    "previewAlt": "Tampilan antarmuka Zero Budget menampilkan total kas gabungan multi-akun dan fitur catat cepat bocor halus",
+    "keywords": [
+      "budget planner",
+      "arus kas",
+      "personal finance",
+      "bocor halus",
+      "50/30/20",
+      "multi-akun",
+      "GoPay",
+      "OVO",
+      "pengeluaran",
+      "keuangan pribadi"
+    ],
+    "overview": "Zero Budget dirancang untuk membantu mahasiswa dan pekerja muda memantau posisi kas lintas dompet digital maupun rekening bank dalam satu tampilan ringkas. Fokus utamanya adalah menangkap pengeluaran kecil berulang ('bocor halus') secara instan sekaligus menjaga disiplin anggaran melalui aturan 50/30/20 dan peringatan ambang batas 80%.",
+    "useCase": "Pengelolaan uang saku dan arus kas bulanan mahasiswa, pelacakan pengeluaran harian lintas e-wallet dan bank, serta evaluasi kebiasaan belanja konsumtif.",
+    "keyFeatures": [
+      "Ringkasan Kas Multi-Akun real-time (GoPay, OVO, Rekening Bank)",
+      "Catat Cepat \"Bocor Halus\" sekali klik (kopi, jajan, biaya admin)",
+      "Status Anggaran Bulanan & Peringatan Dini (threshold 80%)",
+      "Alokasi Dana Otomatis 50/30/20 (Kebutuhan, Keinginan, Tabungan)",
+      "Riwayat Transaksi & Grafik Komposisi Pengeluaran"
+    ],
+    "coreFormula": "Alokasi 50/30/20 = 50% Kebutuhan · 30% Keinginan · 20% Tabungan  |  Alert ≥ 80% Budget",
+    "architectureNotes": [
+      "Menggabungkan saldo beberapa sumber dana (GoPay, OVO, dan Rekening Bank) ke dalam satu ringkasan kas real-time.",
+      "Menyediakan tombol aksi cepat sekali klik untuk mencatat pengeluaran mikro agar hambatan pencatatan seminimal mungkin.",
+      "Memantau rasio realisasi belanja terhadap plafon anggaran bulanan dan memicu peringatan dini otomatis ketika pemakaian mencapai 80%."
+    ],
+    "usageGuide": [
+      "Klik 'Launch App' untuk membuka Zero Budget di Gemini Canvas.",
+      "Atur saldo awal masing-masing akun (GoPay, OVO, Rekening Bank) serta nominal pemasukan atau batas anggaran bulanan.",
+      "Gunakan tombol Catat Cepat 'Bocor Halus' untuk mencatat pengeluaran harian seperti kopi, jajan, atau biaya admin hanya dengan satu klik.",
+      "Pantau indikator alokasi 50/30/20, grafik komposisi pengeluaran, dan status peringatan 80% secara berkala."
+    ]
+  },
+  {
+    "id": "kalkulator-pajak-otomatis-dpp-ppn",
+    "name": "Kalkulator Pajak Otomatis (DPP & PPN)",
+    "category": "Tax",
+    "platform": "Gemini Canvas",
+    "tagline": "Hitung DPP & PPN sesuai regulasi terbaru dalam hitungan detik.",
+    "shortDescription": "Mempermudah perhitungan pajak secara cepat dengan dukungan skema DPP Nilai Lain 11/12, PPN 12%, hingga ekstraksi harga bruto include PPN. Tersedia juga panduan rumus acuan dan fitur rekap riwayat yang siap diekspor ke CSV untuk kebutuhan audit.",
+    "launchUrl": "https://share.gemini.google/MExu1ruA2veF",
+    "previewType": "pajak-dpp-ppn",
+    "previewImage": "/previews/pajak-dpp-ppn.png",
+    "previewAlt": "Tampilan antarmuka SIDPP Kalkulator Pajak Otomatis DPP dan PPN menampilkan layanan hitung DPP 11/12 dan Include PPN",
+    "keywords": [
+      "pajak",
+      "DPP",
+      "PPN",
+      "PPN 12%",
+      "DPP Nilai Lain 11/12",
+      "bruto",
+      "include PPN",
+      "besaran tertentu",
+      "audit trail",
+      "CSV",
+      "perpajakan"
+    ],
+    "overview": "Kalkulator Pajak Otomatis (DPP & PPN) menyederhanakan perhitungan Pajak Pertambahan Nilai sesuai ketentuan terbaru, termasuk skema DPP Nilai Lain 11/12 dengan tarif PPN 12%, perhitungan DPP normal, ekstraksi dari harga bruto yang sudah termasuk PPN, hingga skema Besaran Tertentu. Seluruh riwayat kalkulasi tersimpan rapi dan dapat diekspor ke CSV untuk keperluan verifikasi maupun dokumentasi audit.",
+    "useCase": "Simulasi perpajakan mata kuliah Perpajakan & Brevet, pengecekan cepat faktur pajak transaksi B2B/UMKM, dan penyusunan kertas kerja rekapitulasi PPN.",
+    "keyFeatures": [
+      "Hitung DPP (skema Nilai Lain 11/12 & skema normal)",
+      "Ekstraksi Harga Bruto (Include PPN)",
+      "Perhitungan Besaran Tertentu",
+      "Riwayat & Audit Trail dengan fitur Export ke CSV",
+      "Panduan Rumus Acuan & Reset Sesi Data"
+    ],
+    "coreFormula": "DPP Nilai Lain = (11 ÷ 12) × Harga Jual  |  PPN = 12% × DPP Nilai Lain (= 11% Efektif)",
+    "architectureNotes": [
+      "Mendukung empat mode kalkulasi inti: DPP Nilai Lain (11/12 × 12%), DPP Normal, Ekstraksi Harga Bruto (Include PPN), dan Besaran Tertentu.",
+      "Menyimpan setiap hasil perhitungan ke dalam daftar Riwayat & Audit Trail dalam sesi aktif dengan opsi unduh ke format CSV.",
+      "Dilengkapi panel Panduan Rumus Acuan serta tombol Reset Sesi Data agar cocok untuk latihan soal maupun rekonsiliasi cepat di Gemini Canvas."
+    ],
+    "usageGuide": [
+      "Klik 'Launch App' untuk membuka Kalkulator Pajak Otomatis di Gemini Canvas.",
+      "Pilih mode perhitungan yang dibutuhkan: DPP Nilai Lain 11/12, Skema Normal, Ekstraksi Harga Bruto (Include PPN), atau Besaran Tertentu.",
+      "Masukkan nilai transaksi dan cek hasil DPP serta PPN terutang beserta panduan rumus acuannya.",
+      "Simpan ke riwayat sesi, lalu gunakan fitur 'Export ke CSV' bila membutuhkan rekap audit atau klik 'Reset Sesi Data' untuk memulai perhitungan baru."
+    ]
+  }
+]
