@@ -72,3 +72,4 @@ Untuk memastikan platform web **NUMERA App Gallery** ringan, cepat diakses, muda
 
 * **Outbound App Launches:** Jumlah klik pada tombol *"Buka Aplikasi"* menuju *mini-app* berbasis Google.
 * **Kelengkapan Dokumentasi:** Seluruh *mini-app* yang terdaftar memiliki deskripsi fungsional yang jelas, label platform Google yang sesuai, dan tautan yang berfungsi baik.
+a
